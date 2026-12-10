@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berkeley For Safe AI</title>
+  <meta name="description" content="Berkeley students lobbying for AI safety legislation. Current campaign: pass California's AB 1 and SB 27.">
+  <meta property="og:title" content="Berkeley For Safe AI">
+  <meta property="og:description" content="Berkeley students lobbying for AI safety legislation. Current campaign: pass AB 1 and SB 27.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/photos/hero.jpg">
+  <meta name="theme-color" content="#1C2E5A">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Barlow Condensed is only used for the lettering in the seal -->
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Public+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  TO DO: kickoff time and location are still "TBA" (search for "TBA").
+-->
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="seal" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="59.5" fill="#1C2E5A"/>
+    <circle cx="60" cy="60" r="55" fill="none" stroke="#F2B230" stroke-width="1.6"/>
+    <circle cx="60" cy="60" r="37.5" fill="none" stroke="#F2B230" stroke-width="1.6"/>
+    <path id="seal-t" d="M24.49 80.5A41 41 0 1 1 95.51 80.5" fill="none"/>
+    <path id="seal-b" d="M10.25 73.33A51.5 51.5 0 0 0 109.75 73.33" fill="none"/>
+    <text font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="700" font-size="15" letter-spacing="4.5" fill="#FFFFFF"><textPath href="#seal-t" startOffset="50%" text-anchor="middle">BERKELEY</textPath></text>
+    <text font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="700" font-size="15" letter-spacing="2.6" fill="#FFFFFF"><textPath href="#seal-b" startOffset="50%" text-anchor="middle">FOR SAFE AI</textPath></text>
+    <polygon fill="#F2B230" points="13.75,56 14.74,58.64 17.55,58.76 15.35,60.52 16.1,63.24 13.75,61.68 11.4,63.24 12.15,60.52 9.95,58.76 12.76,58.64"/>
+    <polygon fill="#F2B230" points="106.25,56 107.24,58.64 110.05,58.76 107.85,60.52 108.6,63.24 106.25,61.68 103.9,63.24 104.65,60.52 102.45,58.76 105.26,58.64"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(60 59.5) scale(0.86) translate(-32 -31.5)" d="M31 1.5h2V7h-2zM32 6l-7 15h14zM22 21h20v3H22zM24 24h16v12H24zM27 34.5v-6a2 2 0 0 1 4 0v6zM33 34.5v-6a2 2 0 0 1 4 0v6zM22 36h20v3H22zM25 39h14v18H25zM34.6 44a2.6 2.6 0 1 1-5.2 0 2.6 2.6 0 1 1 5.2 0zM28.4 49.5h1.7v5.5h-1.7zM33.9 49.5h1.7v5.5h-1.7zM22 57h20v4.5H22z"/>
+    <rect x="44" y="86.2" width="32" height="1.5" rx=".75" fill="#F2B230"/>
+    <polygon fill="#F2B230" points="45.5,58.4 46.14,60.12 47.97,60.2 46.54,61.34 47.03,63.1 45.5,62.09 43.97,63.1 44.46,61.34 43.03,60.2 44.86,60.12"/>
+    <polygon fill="#F2B230" points="74.5,58.4 75.14,60.12 76.97,60.2 75.54,61.34 76.03,63.1 74.5,62.09 72.97,63.1 73.46,61.34 72.03,60.2 73.86,60.12"/>
+  </symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="Berkeley For Safe AI, back to top">
+      <svg class="brand__logo" aria-hidden="true"><use href="#seal"/></svg>
+      <span class="brand__name">Berkeley For Safe AI</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#campaign">Campaign</a>
+      <a href="#kickoff">Events</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--primary btn--sm" href="https://signal.group/#CjQKICfjGOQyDfCLq-mye2ib-tWOhnCTCXBaIEkbCuksg1k5EhDD9DPHryvrbJgGlKAeHRoI" target="_blank" rel="noopener">
+      <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Join Signal
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <img class="hero__img" src="assets/photos/hero.jpg" alt="Marchers at an AI safety rally carrying hand-lettered signs, including one reading In a race off a cliff, no one wins">
+    <div class="wrap hero__inner">
+      <div class="hero__card">
+        <h1><span class="hero__l1">Berkeley students</span> <span class="hero__hl">for safe AI.</span></h1>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="https://signal.group/#CjQKICfjGOQyDfCLq-mye2ib-tWOhnCTCXBaIEkbCuksg1k5EhDD9DPHryvrbJgGlKAeHRoI" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Join our Signal group
+          </a>
+          <a class="btn btn--outline btn--lg" href="#kickoff">
+            <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Kickoff · Fri, Dec 11
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="about__text">
+        <h2>We are Berkeley students working to get smart AI safety laws passed.</h2>
+        <p class="lede">In San Francisco, a few companies are building AI at a reckless pace. We think that there should be some regulation on a technology that will affect the entire public. We're helping students make their voices heard on the issue of AI. No background in AI or politics is required to join!</p>
+      </div>
+      <figure class="photo">
+        <img src="assets/photos/about.jpg" alt="Marchers under a Stop the AI Race banner holding signs, one reading callcongress.ai" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="campaign">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Pass AB 1 and SB 27.</h2>
+        <p class="lede">Since the major AI companies are based in California, our state has the power to pass important legislation. We're particularly excited about two bills introduced on December 7, 2026: The ASSURE Act, and The Keeping Human Control of AI Act.</p>
+      </div>
+
+      <div class="bills">
+        <article class="bill">
+          <p class="label">Assembly Bill</p>
+          <p class="bill__num">AB 1</p>
+          <h3 class="bill__title">The ASSURE Act</h3>
+          <p class="bill__author">Assemblymember Rebecca Bauer-Kahan</p>
+          <ul class="bill__points">
+            <li>Risk assessments before a model is released</li>
+            <li>Serious incidents reported to the state within 24 hours</li>
+            <li>Independent, state-assigned evaluators at the largest developers</li>
+            <li>Stronger whistleblower protections</li>
+          </ul>
+          <div class="bill__links">
+            <a href="https://assureact.org" target="_blank" rel="noopener">assureact.org <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+            <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1" target="_blank" rel="noopener">Bill text <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+          </div>
+        </article>
+
+        <article class="bill">
+          <p class="label">Senate Bill</p>
+          <p class="bill__num">SB 27</p>
+          <h3 class="bill__title">The Keeping Human Control of AI Act</h3>
+          <p class="bill__author">Senator Josh Becker</p>
+          <ul class="bill__points">
+            <li>Monthly reports to the state from the largest developers</li>
+            <li>A cap on using AI to build more powerful AI</li>
+            <li>A waiting period before a new model is used to build the next one</li>
+            <li>Enforced by the Attorney General</li>
+          </ul>
+          <div class="bill__links">
+            <a href="https://humancontrolact.org" target="_blank" rel="noopener">humancontrolact.org <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+            <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27" target="_blank" rel="noopener">Bill text <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="tracker">
+        <p class="label">Where things stand</p>
+        <ol class="tracker__steps">
+          <li class="is-done"><strong>Introduced</strong><span>Dec. 7, 2026</span></li>
+          <li class="is-next"><strong>Committee hearings</strong><span>January 2027</span></li>
+          <li><strong>Floor votes</strong></li>
+          <li><strong>Signed into law</strong></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <figure class="band">
+    <img src="assets/photos/band.jpg" alt="Rally crowd under a Stop the AI Race banner holding signs reading Freeze AI now" loading="lazy">
+    <div class="wrap">
+      <blockquote cite="https://safe.ai/work/statement-on-ai-risk">
+        <p>“Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.”</p>
+        <cite><a href="https://safe.ai/work/statement-on-ai-risk" target="_blank" rel="noopener">Statement on AI Risk <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a> · signed by hundreds of AI scientists and industry leaders</cite>
+      </blockquote>
+    </div>
+  </figure>
+
+  <section class="section" id="kickoff">
+    <div class="wrap">
+      <article class="event">
+        <div class="event__date" aria-hidden="true">
+          <span class="event__dow">Friday</span>
+          <span class="event__day">11</span>
+          <span class="event__mon">Dec 2026</span>
+        </div>
+        <div class="event__body">
+          <h2 class="event__title">Kickoff Meeting</h2>
+          <ul class="event__meta">
+            <li class="sr-only">Friday, December 11, 2026</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Time TBA</li><!-- EDIT: e.g. 6:00–7:30 PM -->
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Location TBA</li><!-- EDIT: building + room -->
+          </ul>
+          <p>Come to our first meeting! We'll be introducing the group, and giving a short presentation about AI safety and the current political situation as we see it. We'll also do some planning for January. We're super excited about running call &amp; letter-writing campaigns, meeting with reps in Sac, and whatever other ideas you might have. We're also looking for more board members. Come hang out, everyone is welcome!</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="faq">
+    <div class="wrap faq">
+      <h2>FAQ</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Is this partisan?</summary>
+          <p>No. AI Safety is not a left or right issue. We work with lawmakers from both parties, and anyone is welcome.</p>
+        </details>
+        <details>
+          <summary>Do I need to know about AI or policy?</summary>
+          <p>No. We'll get you up to speed on the risks and the bills.</p>
+        </details>
+        <details>
+          <summary>Is this Berkeley's only AI safety club?</summary>
+          <p>No, there is also the Berkeley AI Safety Initiative, which is Berkeley's main AI safety club. We focus more on political advocacy.</p>
+        </details>
+        <details>
+          <summary>Who runs and funds this?</summary>
+          <p>Berkeley students run it. We're part of For Safe AI, a program of the nonprofit <a href="https://kairos-project.org" target="_blank" rel="noopener">Kairos</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join">
+    <div class="wrap">
+      <h2>Get involved</h2>
+      <a class="btn btn--primary btn--lg" href="https://signal.group/#CjQKICfjGOQyDfCLq-mye2ib-tWOhnCTCXBaIEkbCuksg1k5EhDD9DPHryvrbJgGlKAeHRoI" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Join our Signal group
+      </a>
+      <p class="join__alt"><a href="https://www.instagram.com/berkeleyforsafeai/" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:berkeleyforsafeai@gmail.com">Email</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <svg class="footer__logo" aria-hidden="true"><use href="#seal"/></svg>
+        <p class="footer__name">Berkeley For Safe AI</p>
+      </div>
+      <nav class="footer__col" aria-label="Get involved">
+        <h3>Get involved</h3>
+        <ul>
+          <li><a href="https://signal.group/#CjQKICfjGOQyDfCLq-mye2ib-tWOhnCTCXBaIEkbCuksg1k5EhDD9DPHryvrbJgGlKAeHRoI" target="_blank" rel="noopener">Signal group</a></li>
+          <li><a href="https://www.instagram.com/berkeleyforsafeai/" target="_blank" rel="noopener">Instagram: @berkeleyforsafeai</a></li>
+          <li><a href="mailto:berkeleyforsafeai@gmail.com">berkeleyforsafeai@gmail.com</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="The campaign">
+        <h3>The campaign</h3>
+        <ul>
+          <li><a href="https://assureact.org" target="_blank" rel="noopener">AB 1: The ASSURE Act</a></li>
+          <li><a href="https://humancontrolact.org" target="_blank" rel="noopener">SB 27: Keeping Human Control of AI</a></li>
+          <li><a href="https://findyourrep.legislature.ca.gov/" target="_blank" rel="noopener">Find your state legislators</a></li>
+          <li><a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener">Find your member of Congress</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Learn more">
+        <h3>Learn more</h3>
+        <ul>
+          <li><a href="https://safe.ai/work/statement-on-ai-risk" target="_blank" rel="noopener">Statement on AI Risk</a></li>
+          <li><a href="https://internationalaisafetyreport.org/" target="_blank" rel="noopener">International AI Safety Report</a></li>
+          <li><a href="https://kairos-project.org" target="_blank" rel="noopener">Kairos</a></li>
+          <li><a href="https://ucsbforsafeai.org/" target="_blank" rel="noopener">UCSB For Safe AI</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__disclaimer">Berkeley For Safe AI is a student chapter of For Safe AI, a program of Kairos AI Project, Inc., a nonprofit organization. Not affiliated with or endorsed by the University of California.</p>
+    <p class="footer__copy">© 2026 Berkeley For Safe AI</p>
+  </div>
+</footer>
+
+</body>
+</html>

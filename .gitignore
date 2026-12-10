@@ -1,0 +1,11 @@
+# Original photos and reference images: keep these OUT of the public repo.
+# The site uses resized, metadata-stripped copies in assets/photos/.
+/DSC_*
+/IMG_*
+/signal-*
+/images.jpg
+/images.png
+/seal-profile-photo.png
+Screenshot*.png
+
+.DS_Store
