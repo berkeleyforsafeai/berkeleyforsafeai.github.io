@@ -310,3 +310,10 @@ h2 {
   .brand__name { font-size: 17px; }
   .footer__grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Main page: link to the Learn page ---------- */
+
+.about__more { margin: 24px 0 0; font-weight: 600; }
+.about__more a { display: inline-flex; align-items: center; gap: .4em; color: var(--navy); text-decoration: underline; text-decoration-color: #B8BECA; text-underline-offset: 4px; }
+.about__more a:hover { text-decoration-color: var(--navy); }
+.nav a[aria-current="page"] { border-color: var(--yellow); }

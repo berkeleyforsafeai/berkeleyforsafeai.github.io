@@ -1,6 +1,10 @@
 # Berkeley For Safe AI website
 
-A single static page: `index.html` + `styles.css` + `assets/`. It has no build step, so open `index.html` in a browser to preview it.
+A static site with no build step. Open any `.html` file in a browser to preview it.
+
+- `index.html` + `styles.css`: the main page.
+- `essay/index.html` + `essay/essay.css`: the essay page, at `/essay/`. It has its own simpler, book-like style. To write it, replace each `<p class="placeholder">[coming soon]</p>` with normal `<p>…</p>` paragraphs. The title and section headings are working titles.
+- `assets/`: photos, seal and favicon, shared by both pages.
 
 ## Before publishing
 
