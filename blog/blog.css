@@ -1,4 +1,4 @@
-/* Berkeley For Safe AI: essay page
+/* Berkeley For Safe AI: blog (index + posts)
    A quiet, book-like reading layout. Separate from the main site's styles.css. */
 
 :root {
@@ -23,7 +23,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 400 20px/1.75 var(--serif);
+  font: 400 20px/1.7 var(--serif);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -35,68 +35,90 @@ a { color: inherit; }
 
 .top {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  max-width: 1080px; margin: 0 auto; padding: 20px var(--gutter);
+  max-width: 1080px; margin: 0 auto; padding: 18px var(--gutter);
   font: 500 14px/1.2 var(--sans);
 }
 .top__brand { display: flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; }
 .top__brand svg { width: 34px; height: 34px; flex: none; }
 .top__brand span { font: 600 17px/1.1 var(--serif); }
-.top__link { color: var(--red); text-decoration: underline; text-decoration-color: rgba(185, 31, 46, .35); text-underline-offset: 4px; }
-.top__link:hover { text-decoration-color: var(--red); }
+.top__nav { display: flex; align-items: center; gap: 22px; }
+.top__nav a { color: var(--navy); text-decoration: none; text-underline-offset: 4px; }
+.top__nav a:hover, .top__nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--yellow); }
+.top__nav a.top__link { color: var(--red); text-decoration: underline; text-decoration-color: rgba(185, 31, 46, .35); }
+.top__nav a.top__link:hover { text-decoration-color: var(--red); }
 
-/* ---------- Essay ---------- */
+/* ---------- Page column (shared by the blog index and posts) ---------- */
 
-.essay { max-width: calc(660px + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+.essay, .blog { max-width: calc(660px + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 
-.essay__head { padding: clamp(64px, 12vw, 128px) 0 8px; text-align: center; }
-.essay .essay__kicker {
-  margin: 0 0 18px;
+.essay__head { padding: clamp(40px, 7vw, 80px) 0 0; text-align: center; }
+:is(.essay, .blog) .essay__kicker {
+  margin: 0 0 14px;
   font: 600 12px/1.2 var(--sans);
   letter-spacing: .2em; text-transform: uppercase;
   color: var(--muted);
 }
-.essay h1 {
-  margin: 0 0 18px;
+:is(.essay, .blog) h1 {
+  margin: 0 0 14px;
   font: 600 clamp(38px, 6vw, 60px)/1.1 var(--serif);
   letter-spacing: -.015em;
   color: var(--navy);
   text-wrap: balance;
 }
-.essay .essay__dek { margin: 0 auto; max-width: 520px; font-style: italic; font-size: 22px; line-height: 1.5; color: var(--muted); }
+:is(.essay, .blog) .essay__dek { margin: 0 auto; max-width: 520px; font-style: italic; font-size: 22px; line-height: 1.5; color: var(--muted); }
 
-.ornament { width: 48px; height: 2px; margin: 56px auto; border: 0; background: var(--yellow); }
+.ornament { width: 48px; height: 2px; margin: 40px auto; border: 0; background: var(--yellow); }
 
-.essay section { margin-bottom: 64px; }
+/* ---------- Post ---------- */
+
+.essay section { margin-bottom: 48px; }
 .essay .essay__num { margin: 0 0 6px; font: italic 500 18px/1 var(--serif); color: var(--gold); }
 .essay h2 {
-  margin: 0 0 20px;
+  margin: 0 0 16px;
   font: 600 clamp(26px, 3.4vw, 32px)/1.25 var(--serif);
   color: var(--navy);
   text-wrap: balance;
 }
-.essay p { margin: 0 0 1.3em; }
+.essay p { margin: 0 0 1.2em; }
 .essay section a { color: var(--navy); text-decoration-color: rgba(28, 46, 90, .35); text-underline-offset: 3px; }
-.essay blockquote { margin: 1.6em 0; padding-left: 22px; border-left: 2px solid var(--yellow); font-style: italic; color: var(--navy); }
+.essay blockquote { margin: 1.5em 0; padding-left: 22px; border-left: 2px solid var(--yellow); font-style: italic; color: var(--navy); }
 
 .placeholder { font-style: italic; color: var(--muted); }
+
+/* ---------- Blog index: list of posts ---------- */
+
+.posts { margin: 0 0 48px; padding: 0; list-style: none; }
+.post { padding: 28px 0; border-top: 1px solid var(--hair); }
+.post:last-child { border-bottom: 1px solid var(--hair); }
+.post__meta {
+  margin: 0 0 8px;
+  font: 600 12px/1.2 var(--sans);
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--gold);
+}
+.post__title { margin: 0 0 8px; font: 600 clamp(26px, 3.4vw, 32px)/1.25 var(--serif); text-wrap: balance; }
+.post__title a { color: var(--navy); text-decoration: none; }
+.post__title a:hover { text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.post__summary { margin: 0; font-size: 19px; line-height: 1.6; color: var(--muted); }
 
 /* ---------- Footer ---------- */
 
 .bottom {
   max-width: calc(660px + 2 * var(--gutter)); margin: 0 auto;
-  padding: 8px var(--gutter) 64px;
+  padding: 8px var(--gutter) 48px;
   text-align: center;
   font: 400 14px/1.6 var(--sans); color: var(--muted);
 }
 .bottom__brand { display: inline-flex; flex-direction: column; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; }
 .bottom__brand svg { width: 52px; height: 52px; }
 .bottom__brand span { font: 600 17px/1.2 var(--serif); }
-.bottom__links { margin: 14px 0 0; }
+.bottom__links { margin: 12px 0 0; }
 .bottom__links a { color: var(--muted); text-underline-offset: 3px; }
 .bottom__links a:hover { color: var(--navy); }
 
 @media (max-width: 520px) {
   body { font-size: 18px; }
   .top__brand span { display: none; }
-  .essay__dek { font-size: 19px; }
+  .top__nav { gap: 16px; }
+  :is(.essay, .blog) .essay__dek { font-size: 19px; }
 }

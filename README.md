@@ -3,7 +3,11 @@
 A static site with no build step. Open any `.html` file in a browser to preview it.
 
 - `index.html` + `styles.css`: the main page.
-- `essay/index.html` + `essay/essay.css`: the essay page, at `/essay/`. It has its own simpler, book-like style. To write it, replace each `<p class="placeholder">[coming soon]</p>` with normal `<p>…</p>` paragraphs. The title and section headings are working titles.
+- `blog/`: the blog, at `/blog/`. It has its own simpler, book-like style (`blog/blog.css`, shared by the index and every post).
+  - `blog/index.html`: the list of posts, newest first.
+  - `blog/why-care/index.html`: the first post, "Why care about AI safety and politics?" To write it, replace each `<p class="placeholder">[coming soon]</p>` with normal `<p>…</p>` paragraphs. The section headings are working titles. Once it's written, remove "· Coming soon" from its entry in `blog/index.html`.
+  - To add a post: copy `blog/why-care/` to a new folder (e.g. `blog/my-post/`), change the title, `og:` tags and text, then add an `<li class="post">` for it at the top of the list in `blog/index.html`.
+- `essay/index.html`: forwards the old `/essay/` address to the first blog post. Leave it in place so old links keep working.
 - `assets/`: photos, seal and favicon, shared by both pages.
 
 ## Before publishing
