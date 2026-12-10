@@ -28,7 +28,13 @@ The kickoff appears in two places: the button on the front photo and the event c
 
 ## Hosting
 
-Upload the folder to any static host (GitHub Pages, Netlify, Cloudflare Pages). After you have a domain, change `og:image` to an absolute URL (e.g. `https://yourdomain.org/assets/photos/hero.jpg`) so link previews show the photo.
+The site is hosted on GitHub Pages at **https://berkeleyforsafeai.github.io**, from the `main` branch of the `berkeleyforsafeai/berkeleyforsafeai.github.io` repository. Pushing to `main` redeploys it automatically, usually within a minute.
+
+To use a custom domain later:
+1. Buy the domain.
+2. In the repository, go to Settings → Pages → Custom domain and enter it.
+3. Add the DNS records GitHub shows, then turn on "Enforce HTTPS".
+4. Update the `og:url` and `og:image` addresses at the top of `index.html` to the new domain.
 
 ## Design notes
 
