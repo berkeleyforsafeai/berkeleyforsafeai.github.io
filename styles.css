@@ -98,7 +98,7 @@ h2 {
 .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; text-decoration: none; min-width: 0; }
 .brand__logo { width: 46px; height: 46px; flex: none; }
 .brand__name { font: 600 20px/1.1 var(--serif); color: var(--navy); }
-.nav { display: flex; gap: 30px; }
+.nav { display: flex; align-items: center; gap: 30px; }
 .nav a {
   padding: 4px 0;
   font: 500 15px/1 var(--sans);
@@ -317,3 +317,19 @@ h2 {
 .about__more a { display: inline-flex; align-items: center; gap: .4em; color: var(--navy); text-decoration: underline; text-decoration-color: #B8BECA; text-underline-offset: 4px; }
 .about__more a:hover { text-decoration-color: var(--navy); }
 .nav a[aria-current="page"] { border-color: var(--yellow); }
+
+/* "Why care" link in the header: soft, slowly pulsing yellow glow */
+.nav a.nav__highlight {
+  padding: 7px 14px;
+  border: 1px solid var(--yellow); border-radius: 999px;
+  background: #FFF4D6;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(242, 178, 48, .5);
+  animation: nav-glow 2.8s ease-in-out infinite;
+}
+.nav a.nav__highlight:hover { background: #FFEAB0; border-color: var(--yellow); }
+@keyframes nav-glow {
+  0%, 100% { box-shadow: 0 0 6px rgba(242, 178, 48, .35); }
+  50%      { box-shadow: 0 0 18px rgba(242, 178, 48, .8); }
+}
+@media (prefers-reduced-motion: reduce) { .nav a.nav__highlight { animation: none; } }
