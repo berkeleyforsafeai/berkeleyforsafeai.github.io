@@ -5,7 +5,7 @@ Drafts of the Berkeley For Safe AI seal. Open `index.html` in a browser to compa
 | File | What it looks like |
 |---|---|
 | `seal-original` | Navy ring, white tower on navy |
-| `seal-a` | Crimson ring behind the letters, white tower on navy. **This is the one on the site** (same as `assets/seal.svg`) |
+| `seal-a` | Crimson ring behind the letters, white tower on navy. Used on the site until the new logo replaced it. |
 | `seal-b` | Navy ring, crimson disc behind the tower |
 | `seal-c` | Crimson ring, crimson tower on white |
 | `seal-d` | Navy ring, crimson tower on white |
@@ -30,6 +30,6 @@ The site colors are navy `#1C2E5A`, crimson `#B91F2E`, gold `#F2B230` and white 
 
 The lettering uses Barlow Condensed Bold, a free Google font. If it isn't installed on your computer, an SVG opened on its own falls back to Arial Narrow and looks narrower. `index.html` loads the real font. To make a PNG, install the font and export the SVG at 1024×1024 from Figma, Illustrator or Inkscape.
 
-To make a draft the real logo, ask whoever maintains the site. The seal is copied in `assets/seal.svg`, `assets/seal.png` and inline at the top of `index.html`, `blog/index.html` and `blog/why-care/index.html`, and all of them need to change together.
+The site now uses a different logo, `assets/seal.png`. To switch to one of these drafts, ask whoever maintains the site. The header and footer use `assets/seal-192.png` and the tab icon is `assets/favicon.png`, so all three need to be regenerated together.
 
 Everything in this repository is public, including this folder.

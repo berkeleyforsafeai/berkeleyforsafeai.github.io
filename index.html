@@ -12,11 +12,10 @@
   <meta property="og:image" content="https://berkeleyforsafeai.github.io/assets/photos/hero.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1C2E5A">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Barlow Condensed is only used for the lettering in the seal -->
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Public+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -26,22 +25,6 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <svg class="sprite" aria-hidden="true" focusable="false">
-  <symbol id="seal" viewBox="0 0 120 120">
-    <circle cx="60" cy="60" r="59.5" fill="#1C2E5A"/>
-    <circle cx="60" cy="60" r="46.25" fill="none" stroke="#B91F2E" stroke-width="17.5"/>
-    <circle cx="60" cy="60" r="55" fill="none" stroke="#F2B230" stroke-width="1.6"/>
-    <circle cx="60" cy="60" r="37.5" fill="none" stroke="#F2B230" stroke-width="1.6"/>
-    <path id="seal-t" d="M24.49 80.5A41 41 0 1 1 95.51 80.5" fill="none"/>
-    <path id="seal-b" d="M10.25 73.33A51.5 51.5 0 0 0 109.75 73.33" fill="none"/>
-    <text font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="700" font-size="15" letter-spacing="4.5" fill="#FFFFFF"><textPath href="#seal-t" startOffset="50%" text-anchor="middle">BERKELEY</textPath></text>
-    <text font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="700" font-size="15" letter-spacing="2.6" fill="#FFFFFF"><textPath href="#seal-b" startOffset="50%" text-anchor="middle">FOR SAFE AI</textPath></text>
-    <polygon fill="#F2B230" points="13.75,56 14.74,58.64 17.55,58.76 15.35,60.52 16.1,63.24 13.75,61.68 11.4,63.24 12.15,60.52 9.95,58.76 12.76,58.64"/>
-    <polygon fill="#F2B230" points="106.25,56 107.24,58.64 110.05,58.76 107.85,60.52 108.6,63.24 106.25,61.68 103.9,63.24 104.65,60.52 102.45,58.76 105.26,58.64"/>
-    <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(60 59.5) scale(0.86) translate(-32 -31.5)" d="M31 1.5h2V7h-2zM32 6l-7 15h14zM22 21h20v3H22zM24 24h16v12H24zM27 34.5v-6a2 2 0 0 1 4 0v6zM33 34.5v-6a2 2 0 0 1 4 0v6zM22 36h20v3H22zM25 39h14v18H25zM34.6 44a2.6 2.6 0 1 1-5.2 0 2.6 2.6 0 1 1 5.2 0zM28.4 49.5h1.7v5.5h-1.7zM33.9 49.5h1.7v5.5h-1.7zM22 57h20v4.5H22z"/>
-    <rect x="44" y="86.2" width="32" height="1.5" rx=".75" fill="#F2B230"/>
-    <polygon fill="#F2B230" points="45.5,58.4 46.14,60.12 47.97,60.2 46.54,61.34 47.03,63.1 45.5,62.09 43.97,63.1 44.46,61.34 43.03,60.2 44.86,60.12"/>
-    <polygon fill="#F2B230" points="74.5,58.4 75.14,60.12 76.97,60.2 75.54,61.34 76.03,63.1 74.5,62.09 72.97,63.1 73.46,61.34 72.03,60.2 73.86,60.12"/>
-  </symbol>
   <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
@@ -53,7 +36,7 @@
 <header class="site-header">
   <div class="wrap header__inner">
     <a class="brand" href="#top" aria-label="Berkeley For Safe AI, back to top">
-      <svg class="brand__logo" aria-hidden="true"><use href="#seal"/></svg>
+      <img class="brand__logo" src="assets/seal-192.png" alt="" width="46" height="46">
       <span class="brand__name">Berkeley For Safe AI</span>
     </a>
     <nav class="nav" aria-label="Main">
@@ -226,7 +209,7 @@
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
-        <svg class="footer__logo" aria-hidden="true"><use href="#seal"/></svg>
+        <img class="footer__logo" src="assets/seal-192.png" alt="" width="64" height="64">
         <p class="footer__name">Berkeley For Safe AI</p>
       </div>
       <nav class="footer__col" aria-label="Get involved">

@@ -47,5 +47,5 @@ To use a custom domain later:
 ## Design notes
 
 - Colors: navy `#1C2E5A` for text and structure, red `#B91F2E` for the main buttons, yellow `#F2B230` as a thin accent. All are defined at the top of `styles.css`.
-- Fonts (Google Fonts): Source Serif 4 for headings, Public Sans (the U.S. Web Design System typeface) for everything else. Barlow Condensed is loaded only for the lettering in the seal.
-- Logo: `assets/seal.svg` (vector) and `assets/seal.png` (1024×1024, transparent background) for Instagram and WhatsApp avatars. The seal is also inlined at the top of `index.html` as `<symbol id="seal">`. `assets/favicon.svg` is a simplified version without text.
+- Fonts (Google Fonts): Source Serif 4 for headings, Public Sans (the U.S. Web Design System typeface) for everything else.
+- Logo: `assets/seal.png` (1024×1024, transparent background) for Instagram and WhatsApp avatars. Pages show `assets/seal-192.png` in the header and footer, and `assets/favicon.png` is the browser tab icon. Earlier drafts are in `design/seal-versions/`.
