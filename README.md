@@ -23,7 +23,7 @@ Find-and-replace these in `index.html`:
 The site uses web-sized copies in `assets/photos/`, with camera metadata removed:
 
 - `hero.jpg`: full-width photo at the top (from `signal-2026-12-08-…jpg`). The text box covers the left-center.
-- `about.jpg`: next to the "We are Berkeley students…" text (from `IMG_5161_still-14.jpg`), cropped to 4:3.
+- `about.jpg`: next to the "We are Berkeley students…" text (from `signal-2026-12-10-…jpg`), cropped to 4:3 with the left edge trimmed.
 - `band.jpg`: behind the quote (from `DSC_4504.JPG`). The bottom half sits under a dark overlay.
 
 To swap a photo, replace the file with the same name and update its `alt` text in `index.html`.
